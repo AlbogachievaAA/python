@@ -1,0 +1,502 @@
+[
+    {
+        "Название": "A Light in the Attic",
+        "Цена": "£51.77",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Tipping the Velvet",
+        "Цена": "£53.74",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Soumission",
+        "Цена": "£50.10",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Sharp Objects",
+        "Цена": "£47.82",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Sapiens: A Brief History of Humankind",
+        "Цена": "£54.23",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Requiem Red",
+        "Цена": "£22.65",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Dirty Little Secrets of Getting Your Dream Job",
+        "Цена": "£33.34",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+        "Цена": "£17.93",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+        "Цена": "£22.60",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Black Maria",
+        "Цена": "£52.15",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Starving Hearts (Triangular Trade Trilogy, #1)",
+        "Цена": "£13.99",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Shakespeare's Sonnets",
+        "Цена": "£20.66",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Set Me Free",
+        "Цена": "£17.46",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Scott Pilgrim's Precious Little Life (Scott Pilgrim #1)",
+        "Цена": "£52.29",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Rip it Up and Start Again",
+        "Цена": "£35.02",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+        "Цена": "£57.25",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Olio",
+        "Цена": "£23.88",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Mesaerion: The Best Science Fiction Stories 1800-1849",
+        "Цена": "£37.59",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Libertarianism for Beginners",
+        "Цена": "£51.33",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "It's Only the Himalayas",
+        "Цена": "£45.17",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "In Her Wake",
+        "Цена": "£12.84",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "How Music Works",
+        "Цена": "£37.32",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Foolproof Preserving: A Guide to Small Batch Jams, Jellies, Pickles, Condiments, and More: A Foolproof Guide to Making Small Batch Jams, Jellies, Pickles, Condiments, and More",
+        "Цена": "£30.52",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Chase Me (Paris Nights #2)",
+        "Цена": "£25.27",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Black Dust",
+        "Цена": "£34.53",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Birdsong: A Story in Pictures",
+        "Цена": "£54.64",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "America's Cradle of Quarterbacks: Western Pennsylvania's Football Factory from Johnny Unitas to Joe Montana",
+        "Цена": "£22.50",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Aladdin and His Wonderful Lamp",
+        "Цена": "£53.13",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Worlds Elsewhere: Journeys Around Shakespeare’s Globe",
+        "Цена": "£40.30",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Wall and Piece",
+        "Цена": "£44.18",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Four Agreements: A Practical Guide to Personal Freedom",
+        "Цена": "£17.66",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Five Love Languages: How to Express Heartfelt Commitment to Your Mate",
+        "Цена": "£31.05",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Elephant Tree",
+        "Цена": "£23.82",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Bear and the Piano",
+        "Цена": "£36.89",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Sophie's World",
+        "Цена": "£15.94",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Penny Maybe",
+        "Цена": "£33.29",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Maude (1883-1993):She Grew Up with the country",
+        "Цена": "£18.02",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "In a Dark, Dark Wood",
+        "Цена": "£19.63",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Behind Closed Doors",
+        "Цена": "£52.22",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "You can't bury them all: Poems",
+        "Цена": "£33.63",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Slow States of Collapse: Poems",
+        "Цена": "£57.31",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Reasons to Stay Alive",
+        "Цена": "£26.41",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Private Paris (Private #10)",
+        "Цена": "£47.61",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "#HigherSelfie: Wake Up Your Life. Free Your Soul. Find Your Tribe.",
+        "Цена": "£23.11",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Without Borders (Wanderlove #1)",
+        "Цена": "£45.07",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "When We Collided",
+        "Цена": "£31.77",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "We Love You, Charlie Freeman",
+        "Цена": "£50.27",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Untitled Collection: Sabbath Poems 2014",
+        "Цена": "£14.27",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Unseen City: The Majesty of Pigeons, the Discreet Charm of Snails & Other Wonders of the Urban Wilderness",
+        "Цена": "£44.18",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Unicorn Tracks",
+        "Цена": "£18.78",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Unbound: How Eight Technologies Made Us Human, Transformed Society, and Brought Our World to the Brink",
+        "Цена": "£25.52",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Tsubasa: WoRLD CHRoNiCLE 2 (Tsubasa WoRLD CHRoNiCLE #2)",
+        "Цена": "£16.28",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Throwing Rocks at the Google Bus: How Growth Became the Enemy of Prosperity",
+        "Цена": "£31.12",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "This One Summer",
+        "Цена": "£19.49",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Thirst",
+        "Цена": "£17.27",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Torch Is Passed: A Harding Family Story",
+        "Цена": "£19.09",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Secret of Dreadwillow Carse",
+        "Цена": "£56.13",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Pioneer Woman Cooks: Dinnertime: Comfort Classics, Freezer Food, 16-Minute Meals, and Other Delicious Ways to Solve Supper!",
+        "Цена": "£56.41",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Past Never Ends",
+        "Цена": "£56.50",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Natural History of Us (The Fine Art of Pretending #2)",
+        "Цена": "£45.22",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Nameless City (The Nameless City #1)",
+        "Цена": "£38.16",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Murder That Never Was (Forensic Instincts #5)",
+        "Цена": "£54.11",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Most Perfect Thing: Inside (and Outside) a Bird's Egg",
+        "Цена": "£42.96",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Mindfulness and Acceptance Workbook for Anxiety: A Guide to Breaking Free from Anxiety, Phobias, and Worry Using Acceptance and Commitment Therapy",
+        "Цена": "£23.89",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Life-Changing Magic of Tidying Up: The Japanese Art of Decluttering and Organizing",
+        "Цена": "£16.77",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Inefficiency Assassin: Time Management Tactics for Working Smarter, Not Longer",
+        "Цена": "£20.59",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Gutsy Girl: Escapades for Your Life of Epic Adventure",
+        "Цена": "£37.13",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Electric Pencil: Drawings from Inside State Hospital No. 3",
+        "Цена": "£56.06",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Death of Humanity: and the Case for Life",
+        "Цена": "£58.11",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Bulletproof Diet: Lose up to a Pound a Day, Reclaim Energy and Focus, Upgrade Your Life",
+        "Цена": "£49.05",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Art Forger",
+        "Цена": "£40.76",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Age of Genius: The Seventeenth Century and the Birth of the Modern Mind",
+        "Цена": "£19.73",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "The Activist's Tao Te Ching: Ancient Advice for a Modern Revolution",
+        "Цена": "£32.24",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Spark Joy: An Illustrated Master Class on the Art of Organizing and Tidying Up",
+        "Цена": "£41.83",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Soul Reader",
+        "Цена": "£39.58",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Security",
+        "Цена": "£39.25",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Saga, Volume 6 (Saga (Collected Editions) #6)",
+        "Цена": "£25.02",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Saga, Volume 5 (Saga (Collected Editions) #5)",
+        "Цена": "£51.04",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Reskilling America: Learning to Labor in the Twenty-First Century",
+        "Цена": "£19.83",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Rat Queens, Vol. 3: Demons (Rat Queens (Collected Editions) #11-15)",
+        "Цена": "£50.40",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Princess Jellyfish 2-in-1 Omnibus, Vol. 01 (Princess Jellyfish 2-in-1 Omnibus #1)",
+        "Цена": "£13.61",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Princess Between Worlds (Wide-Awake Princess #5)",
+        "Цена": "£13.34",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Pop Gun War, Volume 1: Gift",
+        "Цена": "£18.97",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Political Suicide: Missteps, Peccadilloes, Bad Calls, Backroom Hijinx, Sordid Pasts, Rotten Breaks, and Just Plain Dumb Mistakes in the Annals of American Politics",
+        "Цена": "£36.28",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Patience",
+        "Цена": "£10.16",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Outcast, Vol. 1: A Darkness Surrounds Him (Outcast #1)",
+        "Цена": "£15.44",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "orange: The Complete Collection 1 (orange: The Complete Collection #1)",
+        "Цена": "£48.41",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Online Marketing for Busy Authors: A Step-By-Step Guide",
+        "Цена": "£46.35",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "On a Midnight Clear",
+        "Цена": "£14.07",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Obsidian (Lux #1)",
+        "Цена": "£14.86",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "My Paris Kitchen: Recipes and Stories",
+        "Цена": "£33.37",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Masks and Shadows",
+        "Цена": "£56.40",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Mama Tried: Traditional Italian Cooking for the Screwed, Crude, Vegan, and Tattooed",
+        "Цена": "£14.02",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Lumberjanes, Vol. 2: Friendship to the Max (Lumberjanes #5-8)",
+        "Цена": "£46.91",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Lumberjanes, Vol. 1: Beware the Kitten Holy (Lumberjanes #1-4)",
+        "Цена": "£45.61",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Lumberjanes Vol. 3: A Terrible Plan (Lumberjanes #9-12)",
+        "Цена": "£19.92",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Layered: Baking, Building, and Styling Spectacular Cakes",
+        "Цена": "£40.11",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Judo: Seven Steps to Black Belt (an Introductory Guide for Beginners)",
+        "Цена": "£53.90",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "Join",
+        "Цена": "£35.67",
+        "Наличие": "In stock"
+    },
+    {
+        "Название": "In the Country We Love: My Family Divided",
+        "Цена": "£22.00",
+        "Наличие": "In stock"
+    }
+]
